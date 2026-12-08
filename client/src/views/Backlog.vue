@@ -31,10 +31,11 @@
         <div class="card-header">
           <h3 class="card-title">Backlog Items</h3>
         </div>
-        <div v-if="backlogItems.length === 0" style="padding: 3rem; text-align: center;">
-          <p style="font-size: 1.125rem; color: #10b981; font-weight: 600;">
-            ✓ No backlog items - all orders can be fulfilled!
-          </p>
+        <div v-if="backlogItems.length === 0" class="no-backlog">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="success-icon">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+          </svg>
+          <p class="no-backlog-text">No backlog items - all orders can be fulfilled!</p>
         </div>
         <div v-else class="table-container">
           <table>
@@ -150,3 +151,27 @@ export default {
   }
 }
 </script>
+
+<style scoped>
+.no-backlog {
+  padding: 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.success-icon {
+  width: 48px;
+  height: 48px;
+  color: #10b981;
+}
+
+.no-backlog-text {
+  font-size: 1.125rem;
+  color: #10b981;
+  font-weight: 600;
+  margin: 0;
+}
+</style>

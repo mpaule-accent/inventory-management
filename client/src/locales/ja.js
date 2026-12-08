@@ -5,7 +5,9 @@ export default {
     inventory: '在庫',
     orders: '注文',
     finance: '財務',
+    backlog: 'バックログ',
     demandForecast: '需要予測',
+    reports: 'レポート',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
